@@ -1,0 +1,18 @@
+1 npm init-y: configuration command for package .json
+2 create index.js file
+3 install express using npm i express
+4 import express using common modules
+5 create a server using express
+6 install cors
+7 import cors
+8 allow the server to use the cors
+9 allow the server to use the parse middle ware
+10 declare a port and say to listen trhe serve rto the port
+
+
+
+
+Process:
+In Node.js, the process object is a global object that provides information about, and control over, the current Node.js process. It is an instance of EventEmitter and thus can emit and listen for various events. 
+
+
